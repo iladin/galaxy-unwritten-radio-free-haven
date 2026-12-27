@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" id="dj">
+ <!-- coat -->
+ <path d="M28 400c4-62 44-92 104-104h136c60 12 100 42 104 104z" fill="#16192b"/>
+ <path d="M150 292l50 72 50-72-14-34h-72z" fill="#c98058"/>
+ <path d="M136 294l62 106H96zM264 294l-62 106h102z" fill="#e5402a"/>
+ <path d="M136 294l40 106h-26l-34-88zM264 294l-40 106h26l34-88z" fill="#f7efdc"/>
+ <!-- head -->
+ <path d="M112 132c0-60 40-88 88-88s88 28 88 88v64c0 58-40 96-88 96s-88-38-88-96z" fill="#e09a6c"/>
+ <path d="M200 292c48 0 88-38 88-96v-64c0-40-18-66-44-79 14 30 18 62 14 102-5 60-30 110-82 135 8 1 16 2 24 2z" fill="#c98058"/>
+ <!-- beard -->
+ <path d="M112 186c8 22 22 30 42 28 14-2 30-10 46-10s32 8 46 10c20 2 34-6 42-28v18c0 62-38 108-88 108s-88-46-88-108z" fill="#16192b"/>
+ <path d="M164 232c22 9 50 9 72 0-4 21-17 32-36 32s-32-11-36-32z" fill="#f7efdc"/>
+ <path d="M180 256c10-7 30-7 40 0-5 5-12 8-20 8s-15-3-20-8z" fill="#e5402a"/>
+ <path d="M200 168l-15 32c8 8 22 8 30 0z" fill="#b56c46"/>
+ <!-- bandana -->
+ <path d="M106 134C104 66 146 28 200 28s96 38 94 106c-60-22-128-22-188 0z" fill="#e5402a"/>
+ <g fill="#f7efdc"><circle cx="150" cy="82" r="8"/><circle cx="200" cy="62" r="8"/><circle cx="250" cy="82" r="8"/><circle cx="174" cy="102" r="6"/><circle cx="226" cy="102" r="6"/></g>
+ <!-- open eye -->
+ <path d="M130 144q22-14 44-2" fill="none" stroke="#16192b" stroke-width="9" stroke-linecap="round"/>
+ <ellipse cx="153" cy="168" rx="17" ry="13" fill="#f7efdc"/><circle cx="156" cy="168" r="8" fill="#16192b"/>
+ <!-- the eyepatch is a level meter -->
+ <path d="M112 120l108 26M286 160l-10-2" stroke="#16192b" stroke-width="7"/>
+ <path d="M206 142h76v34c0 20-16 32-38 32s-38-12-38-32z" fill="#16192b"/>
+ <path d="M213 149h62v26c0 15-13 25-31 25s-31-10-31-25z" fill="#f6c22d"/>
+ <path d="M222 172a28 28 0 0 1 32-15" fill="none" stroke="#16192b" stroke-width="4"/><path d="M257 158a28 28 0 0 1 10 13" fill="none" stroke="#e5402a" stroke-width="6"/>
+ <g id="needle" style="transform-origin:244px 194px"><path d="M244 194l-14-30" stroke="#16192b" stroke-width="4" stroke-linecap="round"/></g><circle cx="244" cy="193" r="5" fill="#16192b"/>
+ <!-- headphones -->
+ <path d="M96 168C80 70 128 12 200 12s120 58 104 156" fill="none" stroke="#16192b" stroke-width="15"/>
+ <rect x="76" y="138" width="40" height="76" rx="17" fill="#16192b"/><rect x="284" y="138" width="40" height="76" rx="17" fill="#16192b"/>
+ <rect x="84" y="152" width="13" height="48" rx="6" fill="#f6c22d"/><rect x="303" y="152" width="13" height="48" rx="6" fill="#f6c22d"/>
+ <!-- microphone -->
+ <path d="M60 400l58-84" stroke="#16192b" stroke-width="13"/><path d="M60 400l58-84" stroke="#8b8fa8" stroke-width="6"/>
+ <g transform="rotate(35 140 288)"><rect x="112" y="250" width="56" height="78" rx="27" fill="#16192b"/><rect x="118" y="256" width="44" height="66" rx="21" fill="#d9dbe6"/><path d="M118 278h44M118 290h44M118 302h44M132 258v62M148 258v62" stroke="#16192b" stroke-width="3"/></g>
+</svg>

@@ -1,0 +1,5 @@
+models/
+raw/
+__pycache__/
+*.zip
+workshop.json

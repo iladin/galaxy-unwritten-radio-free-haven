@@ -1,0 +1,11 @@
+{
+ "id": "iladin.radiofreehaven",
+ "name": "Radio Free Haven",
+ "version": "1.0",
+ "author": "iladin",
+ "description": "A pirate radio station for your cockpit. Captain Crosstalk, a fully voiced DJ, reacts to your galaxy as it happens: wars and treaties, captured stations and sectors, your kills, your promotions and your explosions. He takes requests, puts you on the air for call-ins and fills the quiet hours with fake ads and gossip.\n\nHe only talks. No credits, ships, prices or wars are changed. Tell him how much radio you want: lots, just the big news, or off.\n\n126 spoken lines, in English with on-screen text. The voice is computer-made (Kokoro text to speech), and the script was written with the help of an AI. In a shared galaxy only the host hears him.\n\nHear him first: https://iladin.github.io/galaxy-unwritten-radio-free-haven/",
+ "format": 2,
+ "game_version": "1.0.8",
+ "tags": ["Sounds", "Scripts", "Text"],
+ "modes": ["sandbox"]
+}

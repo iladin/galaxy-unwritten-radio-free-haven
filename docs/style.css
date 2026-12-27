@@ -1,0 +1,36 @@
+:root{--sun:#f6c22d;--sun2:#f0a81e;--ink:#16192b;--red:#e5402a;--paper:#f7efdc;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{background:var(--ink)}
+body{margin:0;font:18px/1.55 "Familjen Grotesk",system-ui,sans-serif;color:var(--ink);overflow-x:clip}
+h1,h2{font-family:Bungee,Impact,sans-serif;font-weight:400;margin:0;text-wrap:balance}h2{font-size:clamp(27px,3.6vw,48px);line-height:1.08}
+h3{font-size:23px;line-height:1.2;margin:0 0 8px}p{margin:0;max-width:60ch}a{color:inherit;text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:4px solid var(--red);outline-offset:3px}
+section{padding:clamp(48px,7vw,104px) max(5vw,18px,calc(50vw - 620px))}
+
+#show{position:relative;overflow:hidden;background:var(--sun);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 24px;padding-top:clamp(24px,4vw,56px);padding-bottom:clamp(28px,4vw,56px)}
+.rays{position:absolute;left:73%;top:48%;width:260vmax;height:260vmax;margin:-130vmax;background:repeating-conic-gradient(var(--sun) 0 6deg,var(--sun2) 6deg 12deg);animation:spin 240s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+header,.dj,#set{position:relative}
+h1{font-size:clamp(50px,min(7.4vw,12.5vh),104px);line-height:.98}h1 span{color:var(--red)}
+header{align-self:center;padding-bottom:28px}header p{font-weight:600;font-size:clamp(18px,1.7vw,22px);line-height:1.35;margin-top:20px;max-width:27em}
+.dj{align-self:end}.dj svg{display:block;width:min(100%,48vh,460px);margin:0 auto -1px}
+#needle{transition:transform .06s linear}
+#set{grid-column:1/-1;background:var(--ink);color:var(--paper);border-radius:22px;padding:clamp(16px,2.4vw,30px);display:grid;gap:18px}
+#screen{min-height:6em}#station{display:block;color:var(--sun);font-family:Bungee,Impact,sans-serif;font-weight:400;font-size:18px;margin-bottom:6px}
+#line{font-size:clamp(19px,2vw,25px);line-height:1.35;max-width:52em}
+#dial{position:relative;height:74px;background:var(--paper);border-radius:12px;overflow:hidden;touch-action:none;cursor:ew-resize;
+ background-image:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px max(2%,9px));background-size:100% 14px;background-repeat:no-repeat}
+#band i{position:absolute;top:22px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--ink)}#band i.on{background:var(--red)}
+#hand{position:absolute;top:0;bottom:0;width:6px;margin-left:-3px;background:var(--red);left:4%}
+#keys{display:flex;flex-wrap:wrap;gap:8px}#keys button,#power{border:0;border-radius:10px;padding:11px 16px;background:#2b3050;color:var(--paper);min-height:46px}
+#keys button:hover{background:#3b4270}#keys button.on{background:var(--sun);color:var(--ink);font-weight:700}
+#power{justify-self:start;background:var(--red);color:#fff;font-weight:700;font-size:19px;padding:12px 24px}#power:hover{background:#c9321e}
+
+#how{background:var(--paper)}.cues{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:40px}.cues article{border-top:8px solid var(--ink);padding-top:16px}
+#log{background:var(--red);color:#fff;display:grid;grid-template-columns:5fr 6fr;gap:clamp(24px,5vw,72px);align-items:center}#log p{margin-top:18px}
+figure{margin:0}img{display:block;width:100%;height:auto;border-radius:12px}figcaption{font-size:15px;margin-top:8px}
+#get{background:var(--sun)}.ways{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);margin-top:32px}ol{margin:0;padding-left:1.2em}li{margin-bottom:8px}
+code{font:600 .9em Consolas,monospace;overflow-wrap:anywhere}.big{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 24px;border-radius:12px;font-weight:700;text-decoration:none;margin-top:6px}
+footer{background:var(--ink);color:#c9cbdb;padding:36px max(5vw,18px,calc(50vw - 620px));font-size:16px}footer p+p{margin-top:10px}
+@media(max-width:900px){.cues{grid-template-columns:1fr 1fr}#log,.ways{grid-template-columns:1fr}}
+@media(max-width:640px){#show{grid-template-columns:1fr}.dj svg{width:min(62vw,240px)}header{padding-bottom:0}.rays{left:50%;top:44%}.cues{grid-template-columns:1fr}#screen{min-height:10.5em}#keys button{padding:10px 12px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){.rays{animation:none}}
