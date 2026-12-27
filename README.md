@@ -8,6 +8,8 @@ A pirate radio station for the cockpit in Galaxy Unwritten 1.0.8. Captain Crosst
 
 ## Install
 
+**[Subscribe on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864708892)**, or by hand:
+
 1. [Download the mod](https://github.com/iladin/galaxy-unwritten-radio-free-haven/archive/refs/heads/main.zip) and unzip it.
 2. Copy the folder `mod/RadioFreeHaven` into `GalaxyUnwritten/Mods` inside the game's own folder (in Steam: Manage, Browse local files).
 3. Restart the game, load or start a sandbox game and undock.

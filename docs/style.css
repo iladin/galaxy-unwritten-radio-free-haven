@@ -29,7 +29,7 @@ header{align-self:center;padding-bottom:28px}header p{font-weight:600;font-size:
 #log{background:var(--red);color:#fff;display:grid;grid-template-columns:5fr 6fr;gap:clamp(24px,5vw,72px);align-items:center}#log p{margin-top:18px}
 figure{margin:0}img{display:block;width:100%;height:auto;border-radius:12px}figcaption{font-size:15px;margin-top:8px}
 #get{background:var(--sun)}.ways{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);margin-top:32px}ol{margin:0;padding-left:1.2em}li{margin-bottom:8px}
-code{font:600 .9em Consolas,monospace;overflow-wrap:anywhere}.big{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 24px;border-radius:12px;font-weight:700;text-decoration:none;margin-top:6px}
+code{font:600 .9em Consolas,monospace;overflow-wrap:anywhere}.big{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 24px;border-radius:12px;font-weight:700;text-decoration:none;margin-top:18px}
 footer{background:var(--ink);color:#c9cbdb;padding:36px max(5vw,18px,calc(50vw - 620px));font-size:16px}footer p+p{margin-top:10px}
 @media(max-width:900px){.cues{grid-template-columns:1fr 1fr}#log,.ways{grid-template-columns:1fr}}
 @media(max-width:640px){#show{grid-template-columns:1fr}.dj svg{width:min(62vw,240px)}header{padding-bottom:0}.rays{left:50%;top:44%}.cues{grid-template-columns:1fr}#screen{min-height:10.5em}#keys button{padding:10px 12px;font-size:16px}}
